@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
 <title>Lớp học video</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Lexend:wght@500;600&display=swap" rel="stylesheet">
@@ -12,13 +13,13 @@
    PICTURE: login illustration of a screen and book; course covers; resume card with progress
    COLOUR and TYPE: lavender #7C5CD6 lead on near-white, pastel course tints; Lexend titles, Be Vietnam Pro text
    LAYOUT: white top bar, generous whitespace, cards and calm lists, one column on phones */
-:root{color-scheme:light dark;
+:root{color-scheme:light;
 --bg:light-dark(#F8F6FB,#141220);--paper:light-dark(#FFFFFF,#1D1A2C);--ink:light-dark(#2D2640,#EEEBF6);--mute:light-dark(#6E6685,#A9A2BF);
 --line:light-dark(#ECE7F4,#2D2942);--line2:light-dark(#DCD3EC,#3B3655);
 --acc:light-dark(#7C5CD6,#A08BEA);--acc-ink:light-dark(#4B3699,#CBBCFF);--acc-soft:light-dark(#EFEAFB,#2A2445);--acc-btn:light-dark(#6A4BC8,#8E72D9);
 --ok:light-dark(#2F8A5E,#7FD3A8);--danger:light-dark(#C0392B,#FF9B8F);
 --shadow:0 1px 2px rgba(45,38,64,.04),0 8px 24px rgba(45,38,64,.06);--r:18px}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:light}
 .t0{--tb:light-dark(#EEE8FB,#2A2445);--ti:light-dark(#4B3699,#CBBCFF);--td:#8E72D9}
 .t1{--tb:light-dark(#FDEDE1,#3A2A22);--ti:light-dark(#8A4519,#F5C29C);--td:#E59A63}
 .t2{--tb:light-dark(#E3F3EA,#1F3329);--ti:light-dark(#1F6043,#9CDDBB);--td:#4BA87C}
@@ -110,7 +111,7 @@ textarea{min-height:88px;resize:vertical}select{appearance:auto;min-height:48px}
 .nextbar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-top:20px;padding-top:20px;border-top:1px solid var(--line)}
 .side{position:sticky;top:84px}.side h3{margin-bottom:12px;font-size:17px}
 .side .row{padding:10px 12px;gap:12px;border-radius:14px}.side .num{width:30px;height:30px;font-size:13px}.side .row strong{font-size:14px}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;margin:28px 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:16px;margin:28px 0}
 .stat{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;box-shadow:var(--shadow)}
 .stat b{display:block;font-family:Lexend,sans-serif;font-size:30px;font-weight:600;line-height:1.1;font-variant-numeric:tabular-nums}
 .stat span{color:var(--mute);font-size:14px}
