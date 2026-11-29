@@ -11,19 +11,19 @@
 /* VOICE: calm, warm, minimal; a quiet study room students enjoy returning to
    IDEA: a tidy notebook shelf, each course its own soft pastel cover
    PICTURE: login illustration of a screen and book; course covers; resume card with progress
-   COLOUR and TYPE: royal blue #1D4ED8 lead on near-white, pastel course tints; Lexend titles, Be Vietnam Pro text
+   COLOUR and TYPE: lavender #7C5CD6 lead on near-white, pastel course tints; Lexend titles, Be Vietnam Pro text
    LAYOUT: white top bar, generous whitespace, cards and calm lists, one column on phones */
 :root{color-scheme:light;
---bg:light-dark(#F6F8FC,#141220);--paper:light-dark(#FFFFFF,#1D1A2C);--ink:light-dark(#1F2638,#EEEBF6);--mute:light-dark(#5F6880,#A9A2BF);
---line:light-dark(#E6EAF2,#2D2942);--line2:light-dark(#D3DAE8,#3B3655);
---acc:light-dark(#1D4ED8,#A08BEA);--acc-ink:light-dark(#1E40AF,#CBBCFF);--acc-soft:light-dark(#E8EEFC,#2A2445);--acc-btn:light-dark(#1D4ED8,#8E72D9);
+--bg:light-dark(#F8F6FB,#141220);--paper:light-dark(#FFFFFF,#1D1A2C);--ink:light-dark(#2D2640,#EEEBF6);--mute:light-dark(#6E6685,#A9A2BF);
+--line:light-dark(#ECE7F4,#2D2942);--line2:light-dark(#DCD3EC,#3B3655);
+--acc:light-dark(#7C5CD6,#A08BEA);--acc-ink:light-dark(#4B3699,#CBBCFF);--acc-soft:light-dark(#EFEAFB,#2A2445);--acc-btn:light-dark(#6A4BC8,#8E72D9);
 --ok:light-dark(#2F8A5E,#7FD3A8);--danger:light-dark(#C0392B,#FF9B8F);
---shadow:0 1px 2px rgba(30,42,80,.04),0 8px 24px rgba(30,42,80,.06);--r:18px}
+--shadow:0 1px 2px rgba(45,38,64,.04),0 8px 24px rgba(45,38,64,.06);--r:18px}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:light}
-.t0{--tb:light-dark(#E8EEFC,#2A2445);--ti:light-dark(#1E40AF,#CBBCFF);--td:#4C74E0}
+.t0{--tb:light-dark(#EEE8FB,#2A2445);--ti:light-dark(#4B3699,#CBBCFF);--td:#8E72D9}
 .t1{--tb:light-dark(#FDEDE1,#3A2A22);--ti:light-dark(#8A4519,#F5C29C);--td:#E59A63}
 .t2{--tb:light-dark(#E3F3EA,#1F3329);--ti:light-dark(#1F6043,#9CDDBB);--td:#4BA87C}
-.t3{--tb:light-dark(#FCE8EF,#1F2A40);--ti:light-dark(#9D2B55,#A9C4F2);--td:#E06A93}
+.t3{--tb:light-dark(#E4ECFA,#1F2A40);--ti:light-dark(#24508F,#A9C4F2);--td:#5B8BD6}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,.ttl{font-family:Lexend,"Be Vietnam Pro",system-ui,sans-serif;font-weight:600;letter-spacing:-.01em;margin:0}
@@ -43,7 +43,7 @@ main{max-width:1180px;margin:0 auto;padding:clamp(24px,4vw,48px) max(4vw,16px) 5
 button{font:inherit;font-weight:600;font-size:15px;min-height:44px;padding:0 18px;border-radius:12px;border:1px solid var(--line2);background:var(--paper);color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s,transform .15s}
 button:hover{border-color:var(--acc)}
 button.pri{background:var(--acc-btn);border-color:var(--acc-btn);color:#fff}
-button.pri:hover{background:#1E40AF;border-color:#1E40AF}
+button.pri:hover{filter:brightness(1.08)}
 button.link{border:0;background:none;padding:0 4px;min-height:40px;color:var(--acc-ink)}
 button.del{border-color:transparent;background:none;color:var(--danger);font-size:14px}
 button.del:hover{background:color-mix(in srgb,var(--danger) 10%,transparent)}
